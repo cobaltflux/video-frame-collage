@@ -1,0 +1,13 @@
+.DS_Store
+AGENTS.md
+node_modules
+*.log
+dist
+build
+__pycache__
+*.pyc
+venv
+tmp
+*.env
+coverage
+cache

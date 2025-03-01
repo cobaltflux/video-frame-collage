@@ -1,0 +1,14 @@
+[project]
+name = "video-frame-collage"
+version = "0.1.0"
+description = "CLI to extract frames and build a collage grid"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "cobaltflux", email = "McgillisPilat793@hotmail.com" }]
+
+[project.scripts]
+vfc = "vfc.cli:main"
+
+[tool.ruff]
+line-length = 100
+
