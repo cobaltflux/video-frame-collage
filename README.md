@@ -13,7 +13,7 @@ Planned features
 - Grid layout with margins and background
 - Output PNG or JPEG, optional scaling
 - Seedable pseudo-random sampling
+- Optional ffprobe integration for real metadata
 
 License
 - Personal project demo. No warranty.
-
