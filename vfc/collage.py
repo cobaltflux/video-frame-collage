@@ -38,4 +38,3 @@ def paste_cells(canvas, images: List, g: Grid):
             idx += 1
         y += g.cell_h + g.margin
     return canvas
-
