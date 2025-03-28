@@ -1,0 +1,4 @@
+[general]
+ignore = body-is-missing, T1
+contrib = CT1
+
